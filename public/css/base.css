@@ -1,0 +1,43 @@
+/* Base: reset, typography and the phone-width app shell */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html,
+body {
+  margin: 0;
+  background: #d8e6f2;
+}
+body {
+  font-family:
+    'Readex Pro',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Tahoma,
+    sans-serif;
+  color: #1b263b;
+  direction: rtl;
+}
+#app {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background: #eaf2f8;
+  position: relative;
+  overflow-x: hidden;
+}
+@media (min-width: 500px) {
+  #app {
+    box-shadow: 0 0 60px rgba(27, 38, 59, 0.18);
+  }
+}
+
+/* Hide the scrollbar: it flashed on the left (RTL) while pages loaded. Scrolling still works. */
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
